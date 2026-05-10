@@ -11,6 +11,6 @@ public class BoneDrake implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-
+		LOGGER.info("[BoneDrake] Mod initialized successfully!");
 	}
 }

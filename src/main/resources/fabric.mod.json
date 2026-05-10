@@ -8,7 +8,6 @@
 		"Zywiolak!"
 	],
 	"contact": {
-		"homepage": "https://bonedragon.net/",
 		"sources": "https://github.com/Mods-By-Zywiolak/Fabric-Mod-1.21.X"
 	},
 	"license": "MIT",
@@ -18,16 +17,10 @@
 		"main": [
 			"net.zywiolak.bonedrake.BoneDrake"
 		],
-		"fabric-datagen": [
-			"net.zywiolak.bonedrake.BoneDrakeDataGenerator"
-		],
 		"client": [
 			"net.zywiolak.bonedrake.BoneDrakeClient"
 		]
 	},
-	"mixins": [
-		"bonedrake.mixins.json"
-	],
 	"depends": {
 		"fabricloader": ">=0.19.2",
 		"minecraft": "~1.21",
